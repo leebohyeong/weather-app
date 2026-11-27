@@ -1,4 +1,4 @@
-import img1 from '../assets/img1.jpg' 
+import img1 from '../assets/img7.jpg' 
 import img2 from '../assets/img2.jpg' 
 import img3 from '../assets/img3.jpg' 
 import img4 from '../assets/img4.jpg' 
@@ -16,7 +16,7 @@ export const getColorByWeatherId = (weatherId) => {
     const group = Math.floor(weatherId / 100);
 
     switch (group) {
-        case 2: return bgImage(img1)
+        case 2: return bgImage(img7)
         case 3: return bgImage(img2)
         case 5: return bgImage(img3)
         case 6: return bgImage(img4)
